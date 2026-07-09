@@ -1,80 +1,80 @@
-# 🏭 Dashboard Interactivo de Datos Industriales
+# 🏭 Interactive Industrial Data Dashboard
 
-![Status](https://img.shields.io/badge/Status-v2.0_Profesional-success)
+![Status](https://img.shields.io/badge/Status-v2.0_Professional-success)
 ![Python](https://img.shields.io/badge/Python-3.11+-blue?logo=python)
 ![Streamlit](https://img.shields.io/badge/Streamlit-UI-red?logo=streamlit)
 ![Tests](https://img.shields.io/badge/Tests-6_Passing-brightgreen)
 
-**Proyecto 4 – Portafolio IIoT**
+> 🌐 **Language / Idioma:** You are reading the English version. | [Leer en Español → READMEES.md](READMEES.md)
 
-Este proyecto es la capa de visualización (Frontend) del ecosistema IIoT. Es una plataforma web interactiva construida con Streamlit y Plotly que permite a gerentes y operadores explorar los datos de mantenimiento y operación en tiempo real.
+This project is the visualization layer (Frontend) of the IIoT ecosystem. It is an interactive web platform built with Streamlit and Plotly that allows managers and operators to explore maintenance and operational data in real time.
 
 ---
 
-## 🎯 Problema que Resuelve
+## 🎯 Problem it Solves
 
-Tener datos aislados en bases de datos o Excels impide la toma de decisiones ágiles. Este dashboard democratiza la información mediante:
-- **Visualización en Tiempo Real:** Gráficos de tendencias energéticas y distribución de costos.
-- **Filtros Dinámicos:** Exploración de datos por fecha, área, equipo y estado operativo.
-- **KPIs de Ingeniería:** Cálculo al vuelo del **MTBF (Tiempo Medio Entre Fallas)**, Costos de Mantenimiento y Paradas Críticas.
-- **Exportación:** Capacidad de descargar la vista actual de datos filtrados en CSV para análisis externo.
+Having data isolated in databases or spreadsheets prevents agile decision-making. This dashboard democratizes information through:
+- **Real-Time Visualization:** Energy trend charts and cost distribution analysis.
+- **Dynamic Filters:** Data exploration by date, area, equipment, and operational status.
+- **Engineering KPIs:** On-the-fly calculation of **MTBF (Mean Time Between Failures)**, Maintenance Costs, and Critical Downtime.
+- **Export:** Ability to download the current filtered data view as CSV for external analysis.
 
-## 🚀 Novedades de la Versión 2.0 (Mejoras 5 Estrellas)
+## 🚀 What's New in Version 2.0 (5-Star Improvements)
 
-- **Arquitectura MVC:** Separación total de la lógica de datos (`data_engine.py`) de la interfaz (`app.py`).
-- **Simulador Realista:** El generador de datos ahora incluye correlaciones matemáticas reales (más horas de uso = mayor probabilidad de falla).
-- **Métricas Avanzadas:** Integración del cálculo de MTBF estimado.
-- **Suite de Pruebas:** Pruebas unitarias con `pytest` para garantizar la precisión de los cálculos del motor.
-- **Exportación de Datos:** Nuevo botón para descargar el subset de datos filtrados.
-- **UI Glassmorphism:** Diseño optimizado para *Dark Mode* con gráficos de Plotly transparentes.
+- **MVC Architecture:** Full separation of data logic (`data_engine.py`) from the interface (`app.py`).
+- **Realistic Simulator:** The data generator now includes real mathematical correlations (more usage hours = higher failure probability).
+- **Advanced Metrics:** Integration of estimated MTBF calculation.
+- **Test Suite:** Unit tests with `pytest` to ensure the accuracy of engine calculations.
+- **Data Export:** New button to download the filtered data subset.
+- **Glassmorphism UI:** Design optimized for *Dark Mode* with transparent Plotly charts.
 
-## 🛠️ Stack Tecnológico
+## 🛠️ Technology Stack
 
-| Herramienta   | Uso                                            |
-|---------------|------------------------------------------------|
-| **Streamlit** | Framework para el desarrollo de la Web App     |
-| **Pandas**    | Procesamiento y filtrado del DataEngine        |
-| **Plotly**    | Visualizaciones interactivas (Dark Theme)      |
-| **Pytest**    | Validaciones de integridad del motor de datos  |
+| Tool          | Usage                                              |
+|---------------|----------------------------------------------------|
+| **Streamlit** | Framework for Web App development                  |
+| **Pandas**    | DataEngine processing and filtering                |
+| **Plotly**    | Interactive visualizations (Dark Theme)            |
+| **Pytest**    | Data engine integrity validations                  |
 
-## 📁 Estructura del Proyecto
+## 📁 Project Structure
 
 ```
 dash_data/
-├── tests/                      # Suite de pruebas unitarias
-│   └── test_dashboard.py       # 6 tests del motor de datos
-├── app.py                      # Interfaz de usuario (Streamlit)
-├── data_engine.py              # Backend lógico (IndustrialDataManager)
-├── generar_datos.py            # Simulador realista de historiales
-├── data_industrial.csv         # Dataset de prueba (2 años de operación)
-├── requirements.txt            # Dependencias
-├── PROYECTO_4_PLAN.md          # Planificación
+├── tests/                      # Unit test suite
+│   └── test_dashboard.py       # 6 data engine tests
+├── app.py                      # User interface (Streamlit)
+├── data_engine.py              # Backend logic (IndustrialDataManager)
+├── generar_datos.py            # Realistic operation history simulator
+├── data_industrial.csv         # Test dataset (2 years of operation)
+├── requirements.txt            # Dependencies
+├── PROYECTO_4_PLAN.md          # Planning document
 └── README.md
 ```
 
-## ⚙️ Instalación y Uso
+## ⚙️ Installation & Usage
 
-1. **Instalar dependencias:**
+1. **Install dependencies:**
    ```bash
    pip install -r requirements.txt
    ```
 
-2. **Generar un nuevo dataset (opcional):**
+2. **Generate a new dataset (optional):**
    ```bash
-   # Genera un historial de 2 años con correlaciones reales
+   # Generates a 2-year history with real correlations
    python generar_datos.py
    ```
 
-3. **Lanzar el Dashboard:**
+3. **Launch the Dashboard:**
    ```bash
    streamlit run app.py
    ```
 
-## 🧪 Pruebas Unitarias
+## 🧪 Unit Tests
 
 ```bash
 pytest tests/ -v
 ```
 
 ---
-**Autor:** Gabriel Castro - Especialista en Automatización e IIoT.
+**Author:** Gabriel Castro - Automation & IIoT Specialist.
